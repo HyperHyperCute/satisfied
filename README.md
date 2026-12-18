@@ -23,6 +23,7 @@
 <table>
   <tr>
     <td align="left">
+      txtxttxtxtt
       <details>
         <summary>test</summary>
         testytest
@@ -32,6 +33,7 @@
       <img src="https://i.pinimg.com/1200x/37/b4/c1/37b4c127d253c6171690da2300974211.jpg" alt="ITRAPPED" width="180">
     </td>
     <td align="right">
+      txtxtxttxtx
       <details>
         <summary>test</summary>
         testytest
