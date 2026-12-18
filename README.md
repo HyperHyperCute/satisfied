@@ -17,3 +17,25 @@
   <summary>test</summary>
   testytest
 </details>
+
+
+
+<table>
+  <tr>
+    <td align="left">
+      <details>
+        <summary>test</summary>
+        testytest
+      </details>
+    </td>
+    <td align="center">
+      <img src="https://i.pinimg.com/1200x/37/b4/c1/37b4c127d253c6171690da2300974211.jpg" alt="ITRAPPED" width="180">
+    </td>
+    <td align="right">
+      <details>
+        <summary>test</summary>
+        testytest
+      </details>
+    </td>
+  </tr>
+</table>
